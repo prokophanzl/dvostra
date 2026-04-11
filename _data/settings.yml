@@ -18,6 +18,7 @@ menu__settings:
     menu__items:
         - title: "Blog (Médium)"
           url: "https://medium.seznam.cz/autor/denisa-vostra-6521"
+          newtab: true
         - title: "Domů"
           url: "/"
         - title: "Životopis"
