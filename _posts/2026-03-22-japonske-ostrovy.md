@@ -4,7 +4,7 @@ title: "Nová kniha: Japonské ostrovy"
 description: "V březnu 2026 vyšla kniha Japonské ostrovy"
 date: 2026-03-22
 author: dvostra
-image: /images/nova_kniha_2026/ostrovy.jpg
+image: /images/nova_kniha_2026/ostrovy.JPG
 image_caption: "Japonské ostrovy"
 featured: true
 ---
