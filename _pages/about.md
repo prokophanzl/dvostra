@@ -13,18 +13,18 @@ V současné době učí na Metropolitní univerzitě Praha, v pomaturitním stu
 
 ---
 
--   1980—1984 Gymnázium Jana Nerudy, Praha
--   1985—1990 VŠCHT Praha
-    -   obor Chemické inženýrství (Ing.)
--   1990—1997 FF UK Praha
-    -   obor Japanologie (Mgr.)
--   od 1997 překlady z japonštiny a z angličtiny, redakční a publikační činnost
-    -   Brody, Mladá fronta, Paseka, Vyšehrad, DharmaGaia, ExOriente, Kant, Universum
--   2001—2007 výuka v pomaturitním studiu japonštiny (LCDH Praha)
--   od 2003 spolupráce s Ústavem dramatické a scénické tvorby DAMU
--   2009—2015 doktorské studium na DAMU, Praha, obor Teorie a praxe divadelní tvorby (Ph.D.)
--   2009—2010 výuka na FF MU Brno
--   od 2009 výuka v pomaturitním studiu japonštiny JŠ Spěváček, Praha
--   od 2010 výuka na Metropolitní univerzitě Praha
--   od 2013 výuka na Gymnáziu Jana Nerudy, Praha
--   2015-2022 výuka na SLU Opava
+- 1980—1984 Gymnázium Jana Nerudy, Praha
+- 1985—1990 VŠCHT Praha
+    - obor Chemické inženýrství (Ing.)
+- 1990—1997 FF UK Praha
+    - obor Japanologie (Mgr.)
+- od 1997 překlady z japonštiny a z angličtiny, redakční a publikační činnost
+    - Brody, Mladá fronta, Paseka, Vyšehrad, DharmaGaia, ExOriente, Kant, Universum
+- od 2003 spolupráce s Ústavem dramatické a scénické tvorby DAMU
+- od 2010 výuka na Metropolitní univerzitě Praha
+- 2001—2007 výuka v pomaturitním studiu japonštiny (LCDH Praha)
+- 2009—2015 doktorské studium na DAMU, Praha, obor Teorie a praxe divadelní tvorby (Ph.D.)
+- 2009—2010 výuka na FF MU Brno
+- 2009—2026 výuka v pomaturitním studiu japonštiny JŠ Spěváček, Praha
+- 2013—2025 výuka na Gymnáziu Jana Nerudy, Praha
+- 2015—2022 výuka na SLU Opava
